@@ -1,7 +1,7 @@
 body {
     padding: 0;
     margin: 0;
-    background: url("Images/Premium\ Photo\ _\ Chocolate\ composition\ with\ copyspace.jpeg");
+    background: url("Images/Premium Photo _ Chocolate composition with copyspace.jpeg");
     background-repeat: no-repeat;
     background-size: cover;
 }
@@ -11,8 +11,9 @@ nav {
     display: flex;
     flex-direction: row;
     padding: 0 0 0 5% ;
-    color: black;
+    color: rgb(104, 27, 27);
     font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: pink;
 }
 
 nav ul {
@@ -20,17 +21,32 @@ nav ul {
     display: flex;
     gap: 25%;
     text-align: center;
-    padding: 0 0 0 40%;
+    padding: 0 0 0 50%;
     align-items: center;
 }
 
 li a {
     text-decoration: none;
-    color: black;
+    color: rgb(104, 27, 27);
     font-size: 20px;
        font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 nav h1 {
-    font-size: 50px;
+    font-size: 30px;
 }
+
+.container{
+    display: flex;
+    justify-content: space-evenly;
+}
+.flavours{
+    background-color: white;
+    width: 30%;
+}
+img {
+    width: 20%;
+    height: auto;
+    align-self: center;
+}
+
